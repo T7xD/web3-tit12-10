@@ -1,0 +1,5 @@
+$kind: http-request
+name: student/{id}
+url: http://127.0.0.1:8000/api/students/99
+method: GET
+order: 2000
